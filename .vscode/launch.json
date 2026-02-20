@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "com.example.Main",
+            "projectName": "clases"
+        },
+        {
+            "type": "karate",
+            "request": "launch",
+            "name": "Karate: Debug",
+            "feature": "${file}",
+            "enableJavaDebugging": true,
+            "enableJsDebugging": true,
+            "skipJdkClasses": true,
+            "skipKarateFramework": true,
+            "skipKarateDependencies": true
+        }
+    ]
+}
